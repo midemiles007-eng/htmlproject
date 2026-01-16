@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>LECTURE2 HTML Continuue</title>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+      charset="utf-8"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      td {
+        border: 2px solid #87ceeb;
+        padding: 5px;
+        text-align: justify;
+      }
+
+      tr:nth-child(even) {
+        background-color: #ffd700;
+        color: #000080;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- TABLE -->
+    <table>
+      <thead>
+        <tr>
+          <td>Company</td>
+          <td>First name</td>
+          <td>Last name</td>
+          <td>Email</td>
+          <td>Country</td>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Enargy</td>
+          <td>Ola</td>
+          <td>mike</td>
+          <td>midemiles007@gmail.com</td>
+          <td>Nigeria</td>
+        </tr>
+        <tr>
+          <td>Enargy</td>
+          <td>Ola</td>
+          <td>mike</td>
+          <td>midemiles007@gmail.com</td>
+          <td>Nigeria</td>
+        </tr>
+        <tr>
+          <td>Enargy</td>
+          <td>Ola</td>
+          <td>mike</td>
+          <td>midemiles007@gmail.com</td>
+          <td>Nigeria</td>
+        </tr>
+        <tr>
+          <td>Enargy</td>
+          <td>Ola</td>
+          <td>mike</td>
+          <td>midemiles007@gmail.com</td>
+          <td>Nigeria</td>
+        </tr>
+        <tr>
+          <td>Enargy</td>
+          <td>Ola</td>
+          <td>mike</td>
+          <td>midemiles007@gmail.com</td>
+          <td>Nigeria</td>
+        </tr>
+        <tr>
+          <td>Enargy</td>
+          <td>Ola</td>
+          <td>John</td>
+          <td>Osb9@gmail.com</td>
+          <td>Germany</td>
+        </tr>
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <td></td>
+          <td></td>
+          <td>Sum</td>
+          <td>6</td>
+          <td></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <br />
+
+    <!-- FORM -->
+
+    <input aria-label="email" type="email" />
+    <input aria-label="number" type="number" />
+    <input aria-label="password" type="password" />
+    <input aria-label="image" type="image" />
+    <input aria-label="range" type="range" />
+    <input aria-label="color" type="color" />
+    <input aria-label="checkbox" type="checkbox" />
+    <input aria-label="datetime" type="datetime" />
+    <input aria-label="datetime-local" type="datetime-local" />
+
+    <!-- LOGIN PAGE -->
+
+    <section class="form-container">
+      <form>
+        <div>
+          <label>Email:</label>
+          <br />
+          <input aria-label="email" type="email" />
+        </div>
+        <div>
+          <label for="Password">Password</label>
+          <br />
+          <input aria-label="password" type="password" name="id" />
+        </div>
+        <div>
+          <button type="button">LOGIN</button>
+        </div>
+
+        <div>
+          <label for="checkbox">Remember me </label>
+          <input aria-label="checkbox" type="checkbox" />
+        </div>
+      </form>
+    </section>
+
+    <br />
+
+    <textarea aria-label="textarea" rows="5" cols="20"> </textarea>
+
+    <!-- SELECT INPUT -->
+
+    <label for=" countries"></label>
+    <br />
+    <select title="option">
+      <option>Nigeria</option>
+      <option>USA</option>
+      <option>UK</option>
+      <option>Canada</option>
+    </select>
+
+    <!-- WITH OPTION GROUPS -->
+    <select title="optiongroup">
+      <optgroup label="Africa">
+        <option>Nigeria</option>
+        <option>Kenya</option>
+        <option>Mali</option>
+        <option>Dr congo</option>
+      </optgroup>
+      <optgroup label="Asia">
+        <option>China</option>
+        <option>Iran</option>
+        <option>Irag</option>
+        <option>Phillipine</option>
+      </optgroup>
+    </select>
+
+    <!-- FORM VALIDATION -->
+    <input
+      title="tel"
+      value="MIDEMILES"
+      readonly
+      type="tel"
+      minlength="11"
+      maxlength="11"
+    />
+    <form>
+      <input
+        title="number"
+        autocomplete="tel"
+        placeholder="Enter your number"
+        required
+        minlength="11"
+        max="11"
+      />
+      <input title="text" pattern="[A-Za-z1-9]{3}" type="text" required />
+      <input type="submit" />
+    </form>
+  </body>
+</html>
